@@ -5,4 +5,4 @@ Comment=Manage virtual audio cables for PipeWire
 Exec=virtual-cables
 Icon=audio-card
 Terminal=false
-Categories=AudioVideo;Audio;Mixer;Settings;
+Categories=AudioVideo;Audio;Mixer;
